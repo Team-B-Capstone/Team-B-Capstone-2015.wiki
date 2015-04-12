@@ -11,3 +11,5 @@
 ## LGLP
 
 ## Common Development and Distribution License
+
+## Mozilla Public License 2.0
