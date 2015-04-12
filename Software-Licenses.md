@@ -9,3 +9,5 @@
 ## GPL
 
 ## LGLP
+
+## Common Development and Distribution License
