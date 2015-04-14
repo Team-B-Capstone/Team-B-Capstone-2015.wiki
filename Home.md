@@ -2,8 +2,8 @@ The purpose of this Wiki is to house all documentation relating to our project a
 
 
 #### Preliminaries
-[Team Agreements](https://github.com/whopper/Team-B-Capstone-2015/wiki/Team-Agreements)
-[Research on Software Licenses](https://github.com/whopper/Team-B-Capstone-2015/wiki/Software-Licenses)
+* [Team Agreements](https://github.com/whopper/Team-B-Capstone-2015/wiki/Team-Agreements) 
+* [Research on Software Licenses](https://github.com/whopper/Team-B-Capstone-2015/wiki/Software-Licenses)
 
 #### Meeting Documentation
 [Meeting Notes and Agendas](http://willhopper.com/capstone/meetings/)
