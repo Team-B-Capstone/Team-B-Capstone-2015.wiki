@@ -1,5 +1,3 @@
-# Team Agreements
-
 The following is the result of our [first team meeting](http://willhopper.com/capstone/meetings/2015/04/first/meeting-1/) on April 12th, 2015, in which we laid some initial ground rules for our interactions and procedures as a team.
 
 
