@@ -5,6 +5,16 @@
 ## BSD
 
 ## MIT
+- Very permissive free software license.
+- Anyone may freely use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software.
+- The software can be integrated into a proprietary product without affecting its proprietary nature. In other words it can be redistributed under a more restrictive license.
+- There are no restrictions on monetizing of the software, it may be copied or redistributed by anyone, even if they charge for it.
+- It is GPL-compatible, so the software could be used in a GPL licensed product.
+- Similar to the Simplified BSD license or ISC license, but states more explicitly the rights of the end user.
+- The software license would not restrict the team or the client from using, modifying, or distributing the software for any reason.
+- The only real requirement of the license is that the copyright notice is included in all substantial portions of the product.
+- The copyright holder owns the code, but the nonrestrictive nature of the license means it does not really matter.
+- The term “MIT license” is ambiguous as several versions exist, notably the “X11 license” and the “Expat License”, the Expat License being the more common.
 
 ## GPL
 #### (Work In Progress):
