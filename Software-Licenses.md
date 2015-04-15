@@ -48,7 +48,7 @@ Merely linking to a gpl library for example, could be construed as creating a de
 - Able to sublicense. You are able to distribute the executable form of a software under the terms of a license of your choice as long as you follow the terms of the original license. You must also make clear that if you redistribute under a different license that it is offered by only you, and not the Initial Developer or Contributor.
 - Incompatible with GNU General Public License (GPL)
 - You can charge a fee if you offer warranty, support or liability. The Initial developer and contributors are not liable.
-
+- This shouldn't restrict us or the customer from working on and using the code, as long as we make the source code available when distributing it. It shouldn't matter who owns the code because anyone is able to use and modify it.
 
 
 ## Mozilla Public License 2.0
