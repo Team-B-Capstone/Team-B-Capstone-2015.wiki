@@ -37,6 +37,8 @@ The license grants the right to use, modify, re-distribute both copies and deriv
 Merely linking to a gpl library for example, could be construed as creating a derivative work under the gpl with all that that implies.
 
 - Long and short of it, we or the client would have a very hard time trying to monetize anything we produce, and the client may very likely have issues about licensing that attaches to their other products if they try to use this commercially.
+Except If
+We sell an exception to the client... (More to come)
 
 ## LGLP
 
