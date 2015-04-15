@@ -42,7 +42,13 @@ Except If
 
 We sell an exception to the client... (More to come)
 
-## LGLP
+## Lesser GNU Public License (LGPL)
+- [Developed by the Free Software Foundation](https://www.gnu.org/licenses/lgpl.html)
+- Created as a compromise between the GPL and BSD/MIT style licenses
+- All the provisions and restrictions of the GPL with **one principal exception**: the license explicitly allows static linking from non-free software.
+- Would allow us to write a library that a company could still use in proprietary code bases. A client wouldn't be restricted from using it as part of a larger closed-source project.
+- However, this client wouldn't be allowed to continue development of our code under a proprietary license without violating the LGPL.
+- The Free Software Foundation encourages developers to license code under the regular GPL and only to use the LGPL as a "[matter of strategy](https://www.gnu.org/licenses/why-not-lgpl.html)".
 
 ## Common Development and Distribution License
 - CDDL is a Copyleft license. 
