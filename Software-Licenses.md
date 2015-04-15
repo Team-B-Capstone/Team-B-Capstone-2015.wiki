@@ -3,6 +3,16 @@
 ## Apache
 
 ## BSD
+- 2 variants, 3-clause and 2-clause.
+- Both are very permissive, allowing any use and modification of our code without any restrictions.
+- 3-clause requires the permission of the copyright holder if someone wants to endorse or advertise a derived product using the copyright holder's name.
+- 2-clause eliminates that requirement entirely
+- Has the standard disclaimer about no warranty
+- Would impose no restrictions on us or our workflow
+- Would impose no restrictions on our sponsor, outside of them using our names to advertise something else they make using our code, if we use the 3-clause version. 2-clause eliminates that restriction.
+- We would still "own" the code, in that we are the copyright holders.
+- This doesn't really matter as anyone can use and modify the code anyway they see fit.
+- If I didn't list a restriction, anything else goes, including monetizing our work. So, it is about as free as you can get.
 
 ## MIT
 - Very permissive free software license.
