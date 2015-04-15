@@ -41,6 +41,15 @@ Merely linking to a gpl library for example, could be construed as creating a de
 ## LGLP
 
 ## Common Development and Distribution License
+- CDDL is a Copyleft license. 
+- Based off of the Mozilla Public License version 1.1
+- You can use, modify, sublicense and use it as part of a larger work but you must make the source code available. Modifications must follow the original license, and should be mentioned.
+- Any software distributed must also be available in Source code form. Must also include a copy of the license with every copy of the source code.
+- Able to sublicense. You are able to distribute the executable form of a software under the terms of a license of your choice as long as you follow the terms of the original license. You must also make clear that if you redistribute under a different license that it is offered by only you, and not the Initial Developer or Contributor.
+- Incompatible with GNU General Public License (GPL)
+- You can charge a fee if you offer warranty, support or liability. The Initial developer and contributors are not liable.
+
+
 
 ## Mozilla Public License 2.0
 - Second iteration of Mozilla's licence, designed to be more compatible, legal, easier to use and understand than earlier versions.
