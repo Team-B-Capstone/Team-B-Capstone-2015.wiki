@@ -39,6 +39,9 @@ Merely linking to a gpl library for example, could be construed as creating a de
 - Long and short of it, we or the client would have a very hard time trying to monetize anything we produce, and the client may very likely have issues about licensing that attaches to their other products if they try to use this commercially.
 
 ## LGLP
+- Created as a compromise between the GPL and BSD/MIT style licenses
+- All the provisions and restrictions of the GPL with one principal exception: the license explitily allows static linking from non-free software.
+- Would allow us to write a library that a company could still use in proprietery code bases.
 
 ## Common Development and Distribution License
 
