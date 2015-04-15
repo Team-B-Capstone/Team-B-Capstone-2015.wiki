@@ -33,3 +33,10 @@ Merely linking to a gpl library for example, could be construed as creating a de
 ## Common Development and Distribution License
 
 ## Mozilla Public License 2.0
+- Second iteration of Mozilla's licence, designed to be more compatible, legal, easier to use and understand than earlier versions.
+- Used for all Mozilla products
+- Less restrictive than GNU (A)GPL and more restrictive than BSD and MIT licencing.
+- Allows the code to be re-used, modified and marketed for profit.
+- Is compatible with Apache and GPL licenses, has been used in tandem with these and other licenses by Mozilla. This is one of its main functionalities: allowing integration with GPL while selling and editing open-source code.
+- Reused code must be noted and accessible. Any modifications to existing code must also be published.
+- Derivative code can be released under any licence and included in proprietary software
