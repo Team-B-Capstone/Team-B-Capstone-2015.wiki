@@ -50,7 +50,7 @@ Merely linking to a gpl library for example, could be construed as creating a de
 
 Except If 
 
-We sell an exception to the client... (More to come)
+We sell an exception to the client... We could in theory license our product with GPL, but if we hold the license, then we can 'sell' an exception to the terms to the client that allows them to use the code in a proprietary system.
 
 ## Lesser GNU Public License (LGPL)
 - [Developed by the Free Software Foundation](https://www.gnu.org/licenses/lgpl.html)
