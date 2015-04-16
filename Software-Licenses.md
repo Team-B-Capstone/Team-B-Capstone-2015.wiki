@@ -27,7 +27,6 @@
 - The term “MIT license” is ambiguous as several versions exist, notably the “X11 license” and the “Expat License”, the Expat License being the more common.
 
 ## GPL
-#### (Work In Progress):
 - Nonpermissive licence!
 
 - Requires publishing source code and terms of the license.
