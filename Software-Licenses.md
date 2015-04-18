@@ -1,7 +1,10 @@
 # Software Licenses
 
 ## Apache
-not done-
+- A license that allows you much freedom with the software, including an explicit right to a patent. “State changes” means that you have to include a notice in each file you modified. 
+- Can: Use Commercially, Modify, Distribute, Sublicense, Use Privately, Use Patent Claims, Place Warranty
+- Cannot: Hold Liable, Use Trademark
+- Must:  Include Copyright, Include License, State Changes, Include Notice 
 
 ## BSD
 - 2 variants, 3-clause and 2-clause.
