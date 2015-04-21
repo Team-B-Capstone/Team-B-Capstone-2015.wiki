@@ -114,6 +114,32 @@
 
 <a name="elearning"/>
 #### eLearning Platform in Accessibility by Dr. Sam Sennott
+* Mission: Combine good teaching and technology
+* Responsive eLearning platform
+* Goal: teach Braille in a fun way.
+* Innovation: a) interactive eLearning experiences, b) engaging educational gaming, c) Social networking
+* Process: focus groups, survey, iterative tech dev, single case designs, quasi-experimental design
+* Some sort of web based platform
+ * User management / group management
+ * Social media integration (Facebook / Twitter)
+   * Send challenges, collaborative learning
+* Adaptive learning / feedback for increased motivation\
+* Instructional gaming component
+* User friendly
+* Users can obtain certificates
+* Scalable
+* Database
+* Integration with other learning platforms
+* Integration with future iOS / Android Apps
+* Tasks / requirements:
+  * Platform evaluation study: use Java for backend
+  * Primary goal: build solid / flexible backend
+  * 1/2 of team on front end, 1/2 of team on back end
+    * User / group management
+      * Credentials, profiles, game scores, lesson management, grades...
+* Open source
+* 5 year plan, very open
+
 
 <a name="docker"/>
 #### Curated Docker by Brandon Sanders
