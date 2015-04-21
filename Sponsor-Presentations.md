@@ -46,17 +46,17 @@
 * Also restore
 * Can run completely offline
 * Tasks:
-** Audit all types of data, classify by permissions type
-** Implement backup / restore for as many as possible
-** Store / read from SD card
-** Prioritize the least privileged data types
-** Must be compatible with Firefox OS 1.0 - 1.4
+  * Audit all types of data, classify by permissions type
+  * Implement backup / restore for as many as possible
+  * Store / read from SD card
+  * Prioritize the least privileged data types
+  * Must be compatible with Firefox OS 1.0 - 1.4
 * Deliverables: Write webapp, user docs, put it all on GitHub, submit app to marketplace, write a blog post.
 * Challenges:
-** Auditing data types across versions
-** Implement compatibility across versions
-** Test across versions
-** Well tested, has automated unit tests
+  * Auditing data types across versions
+  * Implement compatibility across versions
+  * Test across versions
+  * Well tested, has automated unit tests
 * Will be provided with devices
 
 
