@@ -140,12 +140,41 @@
 * Open source
 * 5 year plan, very open
 
-
 <a name="docker"/>
 #### Curated Docker by Brandon Sanders
+* Containerization
+  * Making choices about your container-based stack
+  * Select how to handle 6 common DevOps concerns
+  * Build an environment and give it to user (fully scripted)
+    * Select APIs, stack, implement REST API using stack
+    * Do it the Docker Way (blogs)
+  * Script it
+    * Vagrant / VirtualBox for dev
+    * Amazon for prod
+    * Make it very simple to try out
 
 <a name="wiki"/>
 #### Simultaneous MediaWiki by Brandon Sanders
+* Like Google docs but for MediaWiki
+* HTML5 / Javascript
+* Goals:
+  * Asynchronous, fast, responsive, scalable
+  * Integrated with visual editor
+  * Add mode to visual editor
+* Challenges:
+  * Need to change model baked into Wiki, which is linear
+* Well specified
 
 <a name="reputation"/>
 #### Facebook Reputation by Brandon Sanders
+* "More useful than Linked endorsements"
+* Facebook App
+* Claim your reputation from other sites (LinkedIn, Ebay...)
+* Give rep to other people
+* Goals:
+  * Aggregate + wield reputation
+  * "Viral coefficient greater than 1.0"
+* Working with sponsor:
+  * Agile
+  * Available: office hours, email, IRC...
+  * Weekly meetings
