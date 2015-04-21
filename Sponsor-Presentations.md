@@ -64,6 +64,54 @@
 <a name="carpool"/>
 #### Corporate Carpooling by NAVEX global
 
+* The problem:
+ * Lots of employees driving lots of cars
+ * Get them to carpool and build relationships
+* goal: 500 employees: 250 cars 1 day a week
+ * Connecting riders
+ * Build relationships between coworkers while commuting
+* As an employee I can:
+  * Create a profile with preferences
+  * Pick a location to meet, days of week to carpool, time to arrive / leave work
+  * How many people I can drive
+  * A fun avatar picture
+  * Create a carpool
+    * Name the carpool, set the meetup area, set carpool capacity
+    * Set a carpool profile (talkers, coffee drinkers, sports talk, smokers)
+    * Driving schedule (rotation, days of week, time of day)
+    * Statistics (leaderboards, competition)
+  * Find employees near me who want to carpool (map view)
+  * Be notified of new carpools nearby
+  * Request to join a carpool
+  * Send messages to carpoolers
+  * Reminders of upcoming carpools
+  * Opt out of carpool temporarily or permanently
+* AS a NAVEX Global team member I can:
+  * See leaderboards: top carpools by:
+    * Most people in car
+    * Most days of week
+    * # of miles saved per month
+    * Longest established carpool
+  * Participation by office location
+  * See map of all carpools by office location
+* App features
+  * Available anytime, anywhere (web app)
+  * Fun user experience
+  * Easy to use on mobile
+  * Only NAVEX employees can join
+  * Secure: protect employee info
+  * Source on GitHub (MIT, GPL)
+  * Unit tests, functional (acceptance) tests
+  * Tech stack: open ended: rails, django might be good.
+  * Web primarily, maybe native Android app.
+    * Responsive web design
+    * Must be stable
+  * Backend stack of choosing (hosting..)
+  * Company is flexible in how they will host themselves.
+  * Sponsor schedule: very available, in person and remoe.
+  * Have stakeholders in HR.
+  * Branding: allow client to style with their color / logo.
+
 <a name="elearning"/>
 #### eLearning Platform in Accessibility by Dr. Sam Sennott
 
