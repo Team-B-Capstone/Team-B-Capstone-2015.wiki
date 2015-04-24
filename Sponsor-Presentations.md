@@ -31,34 +31,48 @@
 * Working in parallel with backend team.
 
 ##### Follow up Questions
-* **You mentioned that you're available to meet with your capstone team frequently - would you be able to (or want to) meet with the team once a week, once every two weeks, etc?**
-  * **Along those lines, do you prefer to meet in person or remotely?**
+    * **You mentioned that you're available to meet with your capstone team frequently - would you be
+    able to (or want to) meet with the team once a week, once every two weeks, etc?**
+      * **Along those lines, do you prefer to meet in person or remotely?**
 
-My preference is to meet in person with the team weekly. I find that keeps the project moving along well. 
-I am flexible and open to discussion if the team feels something else works better.
+    My preference is to meet in person with the team weekly. I find that keeps the project moving along well. 
+    I am flexible and open to discussion if the team feels something else works better.
 
-* **Would you be available for quick questions via email, IRC, etc if any big design questions came up mid-sprint?**
+    * **Would you be available for quick questions via email, IRC, etc if any big design questions came
+    up mid-sprint?**
 
-I am available on IRC or other for mid-week questions. I prefer IRC over email as my email gets bogged down.
-
-
-* With what frequency would you like to see progress demos?
-
-For progress demos, I would like to see us create a project schedule and we can put demos/goals in that schedule. I don’t feel the need for a detailed project schedule, but I do feel a high-level schedule helps keep the team on track.
-
-* Would you have a preference on where / what hardware the web app would run during development and later for live demos?
-
-For the live demo, we most likely need to run on a server at MIT/LincolnLabs, but for development purposes, we could use a server I have access to - likely a machine named barista.cs.pdx.edu.
-
-* For the Google watch concept, I believe you already mentioned this, but would you be providing the team with a watch for development if we evaluated the idea and decided to go for it?
-
-Yes, we have funds to purchase a couple watches for the team.
+    I am available on IRC or other for mid-week questions. I prefer IRC over email as my email gets bogged down.
 
 
-* **You specified that the goal of the web app is to emulate a real-time ICU monitoring service. Would you also see any value in also having an analytic component for past historical data (graphing trends of data that's streamed through in the past and such)?**
-  * **My feeling is that the real-time aspect is what will really demonstrate the features of S-Store, and so running analysis on past data might not be a huge value add for the purpose of the project. I figured I'd ask, though!**
+    * With what frequency would you like to see progress demos?
 
-Very good question. We are actually very interested in combining the streaming data with historical data. As you allude to, we agree that pure analytics on the historical data is not the best use case to demonstrate S-Store. However, we do believe a combination of historical data, possibly with an analytical component is an excellent use case  **for S-Store.
+    For progress demos, I would like to see us create a project schedule and we can put 
+    demos/goals in that schedule. I don’t feel the need for a detailed project schedule,
+     but I do feel a high-level schedule helps keep the team on track.
+
+    * Would you have a preference on where / what hardware the web app would run during
+     development and later for live demos?
+
+    For the live demo, we most likely need to run on a server at MIT/LincolnLabs, but for development 
+    purposes, we could use a server I have access to - likely a machine named barista.cs.pdx.edu.
+
+    * For the Google watch concept, I believe you already mentioned this, but would you be
+    providing the team with a watch for development if we evaluated the idea and decided to go for it?
+
+    Yes, we have funds to purchase a couple watches for the team.
+
+
+    * **You specified that the goal of the web app is to emulate a real-time ICU monitoring service.
+     Would you also see any value in also having an analytic component for past historical data 
+    (graphing trends of data that's streamed through in the past and such)?**
+      * **My feeling is that the real-time aspect is what will really demonstrate the
+     features of S-Store, and so running analysis on past data might not be a huge value
+     add for the purpose of the project. I figured I'd ask, though!**
+
+    Very good question. We are actually very interested in combining the streaming data 
+    with historical data. As you allude to, we agree that pure analytics on the historical data 
+    is not the best use case to demonstrate S-Store. However, we do believe a combination of historical 
+    data, possibly with an analytical component is an excellent use case  **for S-Store.
 
 <a name="FFOS"/>
 #### Firefox OS Data Backup and Restore by Mozilla
@@ -87,7 +101,6 @@ Very good question. We are actually very interested in combining the streaming d
   * Test across versions
   * Well tested, has automated unit tests
 * Will be provided with devices
-
 
 
 <a name="carpool"/>
@@ -140,6 +153,26 @@ Very good question. We are actually very interested in combining the streaming d
   * Sponsor schedule: very available, in person and remoe.
   * Have stakeholders in HR.
   * Branding: allow client to style with their color / logo.
+
+##### Follow up Questions
+
+    Carly – great questions. Here are my suggestions:
+
+    Security: A lot of this will be dependent on the authentication methods that
+    you design and implement. We certainly have some Engineers here that could 
+    review the design and provide guidance in this area.
+
+    Customizing for other companies: Our primary goal is to have this working for our
+    company. The ability to work for other companies is an extremely low priority. 
+    In fact it would be one of the first things cut if the scope of the project was too large.
+
+    Meetings / Feedback: I would suggest that we meet at least once a week for a progress 
+    review – we’re   flexible on the location, either PSU or our office – maybe we could rotate.
+    A Skype video call is another option. Beyond that, we want to be highly available to you 
+    for any questions you would like a quick response too. Email is probably best for that.
+
+    Doug
+
 
 <a name="elearning"/>
 #### eLearning Platform in Accessibility by Dr. Sam Sennott
