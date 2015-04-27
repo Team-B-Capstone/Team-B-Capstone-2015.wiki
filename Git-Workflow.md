@@ -30,5 +30,5 @@
 * Finally, click the merge button on the GitHub UI!
 
 ### Process for releasing
-* Merge development into master
-* Create the release tag in master
+* Merge development into master.
+* Create a new tag in master.
