@@ -308,6 +308,7 @@
 
 <a name="log"/>
 #### Log Analysis by Conway
+```
 Log analysis
 Many hundreds of Gigabytes of data
 Web based / Mobile UI
@@ -328,10 +329,11 @@ We had this transaction the other day that didn’t complete quite right - let�
 IT focused product / support staff
 How much development?
 However much we want to do, build our own thing on top of open source
-
+```
 
 <a name="health"/>
 #### System Health Dashboard by Conway
+```
 Avoid not knowing we’re on fire
 Overview of application health
 Simple, intuitive interface
@@ -344,10 +346,11 @@ Responsive design, very aesthetically pleasing
 Possibly iOS
 Issue with New Relic: it doesn’t understand how to monitor some legacy apps
 Tech: Android, iOS 8, Razorflow, Java, HTML5
-
+```
 
 <a name="timecard"/>
 #### Time Card App by Conway
+```
 Workers clocking in and clocking out
 Web based interface
 Allow a user to login and see their time
@@ -355,11 +358,11 @@ Mobile app
 Display employee timecard view
 Utilize Krono’s API
 Same tech stack + Bootstrap
+```
 
 <a name="gerrit"/>
 #### Gerrit Frontend Rewrite by Clark and Greg
-
-
+```
 Replacement Gerrit web client
 What is Gerrit
 Lots of real world users
@@ -409,11 +412,12 @@ Interdiff (diff between diffs)
 User editable dashboards
 Whatever you find is useful while working on project
 Use Gerrit to develop this project -> not GitHub 
-
+```
 
 <a name="time"/>
 #### Android Time Management App by Wayne Haythorne
 
+```
 Decision Fatigue
 Making decisions costs
 Can’t get an Android app to capture “stuff” in an inbox
@@ -466,12 +470,12 @@ Location aware, collaboration support (delegation), automatic calendar connectio
 Everybody involved in free thing is partner in second one
 Open source
 Work out licensing for post open source
-
+```
 
 <a name="decision"/>
 
 #### Real Estate Design App by Ursina Teuscher + Dan
-
+```
 Using knowledge and tools compressed into a simple webapp facilitated by real estate pro
 Licensing: real estate has access to thing, trained to use
 Both parties fill in relevant info about homes they’re considering
@@ -517,10 +521,10 @@ Hosting modeling:
 No plans yet. We’ll think about it.
 No huge data traffic right away, but we’ll need to save user prefs and data
 Software as a service - cloud hosted
-
+```
 <a name="vice"/>
 #### ViceKeeper Retirement Savings app by Dan
-
+```
 ViceKeeper: spontaneous retirement savings
 Help people spontaneously do things like save money
 Not a natural thing for people to do
@@ -537,5 +541,5 @@ Mint, credit card software
 Savings dashboard to comunicate progress
 N2H - progress on dollar transfer from bank account direct to brokerage account IRA
 Not actually expected of us...
-
+```
 
