@@ -307,7 +307,7 @@
 
 
 <a name="log"/>
-
+#### Log Analysis by Conway
 Log analysis
 Many hundreds of Gigabytes of data
 Web based / Mobile UI
@@ -331,6 +331,7 @@ However much we want to do, build our own thing on top of open source
 
 
 <a name="health"/>
+#### System Health Dashboard by Conway
 Avoid not knowing we’re on fire
 Overview of application health
 Simple, intuitive interface
@@ -346,6 +347,7 @@ Tech: Android, iOS 8, Razorflow, Java, HTML5
 
 
 <a name="timecard"/>
+#### Time Card App by Conway
 Workers clocking in and clocking out
 Web based interface
 Allow a user to login and see their time
@@ -354,16 +356,186 @@ Display employee timecard view
 Utilize Krono’s API
 Same tech stack + Bootstrap
 
-
 <a name="gerrit"/>
+#### Gerrit Frontend Rewrite by Clark and Greg
+
+
+Replacement Gerrit web client
+What is Gerrit
+Lots of real world users
+Developed by Google for Android
+Gerrit: review individual commits rather than whole branches in PRs’
+Can’t get a single page diff of everything ← important
+Hard to keep context - have to jump back and forth
+Improve the actual review process through better UI
+Gerrit uses patch sets: each a different commit
+Only the last patch commit is merged
+The workflow is good, but it’s not presented well
+Comments
+Gerrit treats CI comments as human comments
+Noisy! They made some crappy JS to make a table
+CI is different than humans! Make the distinction
+What do you need to review to-do list
+Here’s a list of stuff. Help your coworkers review it
+Gerrit does this poorly right now
+We want to see oldest reviews first
+Gerrit has a rich query system, but it’s not presented well
+Little awareness of related changes
+Order dependent merges
+Where am I in the stack? Do I need to go back and review something else first?
+Need the higher level perspective
+Vinz
+Web client replacement using Garrit REST API
+Build a web app that talks to Garrit: project from scratch! Cool!
+Similar to Gertty
+Modern JS application
+No particular toolkit, just JS
+Something that can be changed to accommodate user needs over time
+Requirements
+Replacement change screen
+basic feature parity with existing screen
+Commenting
+Single page diff for all files
+Diff between patchsets
+Distinguish humans from robots
+Dashboard(s)
+Show users what needs review
+Track important changes
+Open source (Apache2)
+Nice to haves
+Commit message editor
+Bug tracker integration
+Interdiff (diff between diffs)
+User editable dashboards
+Whatever you find is useful while working on project
+Use Gerrit to develop this project -> not GitHub 
 
 
 <a name="time"/>
+#### Android Time Management App by Wayne Haythorne
+
+Decision Fatigue
+Making decisions costs
+Can’t get an Android app to capture “stuff” in an inbox
+Go back and see what the thing was
+Is it actionable?
+Decision tree: no or yes
+No: eliminate, incubate, or file away
+Yes: create projects, multi-step or single step item
+What’s the next action?
+Less than 2 minutes: do it now
+Otherwise delegate, take part yourself
+Some do ASAP, some schedule later
+Filters
+Limiting criteria
+What can I do?
+What can I do in the time I have?
+What do I have the energy to do?
+Don’t talk about priority
+Context is the real determiner of what you can do
+Downtown? Do my shopping
+Home? Do my homework
+What’s my energy level?
+Current best product: OmniFocus for iOS
+Android only has Evernote
+Limitations:
+File centric rather than user centric
+No support for the process itself
+User needs discipline
+Unnecessary navigation
+Cognitive load on users
+System breaks down when user relaxes discipline
+Action filters don’t work
+Singly rooted classification destroys context view
+No integration of filters: user must construct “engage” view
+Trust and reliability issues with web storage
+No use of metadata
+What I want to do, when I came up with it, when I did something
+Collect this data and use it for coaching
+Proposal: three buttons: Capture, Organize, Engage
+Very visually based solution: see slides
+Mechanics:
+Free Google Play store app
+Windows companion
+APIS:
+Google drive, tasks, keep
+Evernote - great capture, published API, unusable file structure
+Can’t record phone calls in Evernote
+Extensions:
+Location aware, collaboration support (delegation), automatic calendar connections, AI coaching (detect krufty tasks)
+Everybody involved in free thing is partner in second one
+Open source
+Work out licensing for post open source
 
 
 <a name="decision"/>
 
+#### Real Estate Design App by Ursina Teuscher + Dan
+
+Using knowledge and tools compressed into a simple webapp facilitated by real estate pro
+Licensing: real estate has access to thing, trained to use
+Both parties fill in relevant info about homes they’re considering
+Several parties can work on a decision
+Equivalent functionality as a decision table
+Basic structure of options, criteria
+Slideshow has tabs
+Realtor places facts
+Purchase takes own notes, uses subjective rating
+Combine perceptions in aggregate
+Everyone distributes 100 important points
+Back end does math, figures out what houses are right
+Matrix shape: options x criteria
+Display this simply and elegantly
+Don’t have to see it all at once
+First rate criteria, then rate it
+Like Turbotax style?
+A progression: later you see facts
+Later you see partner’s scores
+Facilitate discussions
+Useful for Realtors: adds values for their clients, reduce work for realtors themselves
+Help keep track of things important to client
+Realtor tab shows aggregate of client opinions
+Maybe let Realtor demonstrate highlights of houses
+Some things can be objectively presented (distances, facts)
+Maybe used to rate Realtor (how often are rankings high)
+Eventually, realtors use this as a service for clients
+This matrix is generated every time clients come to a realtor
+Custom built every time
+Table begins empty, Realtor adds properties they think the clients would like
+Can allow weighting for parties involved (you get double my weight)
+Clients have individual accounts
+Ideally, this should be executed as real estate only first, rather than general.
+Licensing for the interface: IP: not much to be patented. Lots to sell here.
+Very flexible in monetary compensation / funding
+Estimate our teams effort, develop market rate, we could get money retroactively
+Tech:
+Web app you can login to everywhere (responsive)
+Desktop first
+We can figure out how best to translate needs - up to us
+No strict rules on tech choices
+Hosting modeling:
+No plans yet. We’ll think about it.
+No huge data traffic right away, but we’ll need to save user prefs and data
+Software as a service - cloud hosted
 
 <a name="vice"/>
+#### ViceKeeper Retirement Savings app by Dan
+
+ViceKeeper: spontaneous retirement savings
+Help people spontaneously do things like save money
+Not a natural thing for people to do
+Attaching emotions to “vices”
+In a bar, phone tries to badger you into not 
+Understand personal financial decision history
+11:00 PM = bad designs…
+Mark things as personal vices
+Automatically deduct things from checkings and put into retirement fund
+Device location settings permissions / logical app pinging behavior
+Avatar age progression interface
+Ability for user to set time of dat, vice spending categories, contribution percentage
+Mint, credit card software
+Savings dashboard to comunicate progress
+N2H - progress on dollar transfer from bank account direct to brokerage account IRA
+Not actually expected of us...
 
 
