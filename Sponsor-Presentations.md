@@ -6,6 +6,7 @@
 * [Curated Docker by Brandon Sanders](#docker)
 * [Simultaneous MediaWiki by Brandon Sanders](#wiki)
 * [Facebook Reputation by Brandon Sanders](#reputation)
+* [Inventory System by Nick O'Connor](#inventory)
 
 <a name="MIMIC"/>
 #### S-Store MIMIC by Professor Kristin Tufte
@@ -240,3 +241,56 @@
   * Agile
   * Available: office hours, email, IRC...
   * Weekly meetings
+
+<a name="inventory"/>
+* Basic concept
+* Open source! Doesn’t necessarily have to be internal
+* Multi-platform
+* They are flexible on their workflow: they’ll adapt to what we build
+* We’d have access to the team to ask questions
+* In the beginning: pretty manual process
+  * Open to actually scanning barcodes, QR codes, etc
+* Mobile app: they will ask around office to figure out which platform
+  * Responsive web
+* We will be provided with servers
+* Software they’ve looked at
+  * Must run on Windows, bad
+  * Can’t interact other than exporting / importing CSV
+  * Can’t access over the web
+* Wants hosted solution - web app
+* Inventory needs for small business
+* Managing physical inventory
+* Accuratlly represent data particular to phyiscal inventory of an org
+* Provide simple means to interface both at admin and transactional level
+* Convert data to flat files for transfer/distribution
+* Problems:
+  * No centralized management
+  * Inventory not managed. Some items recorded in various places.. need single source of truth for inventory
+  * No standard operating procedure
+    * Need standards for handling inventory and logging it
+    * Need to provide good reasons to take action
+  * Too many steps
+    * Current processes are cumbersome. Make the thing lighweight, easy
+  * These leads to errors, inefficiencies, stress
+* Software solution:
+  * Current software is too expensive, inflexible
+  * Must be flexible, simple
+* Requirements
+  * Users: access control
+  * Produces: unique id, name, description
+  * Batch details: id, item id, produce id, date, job num, quantities
+  * Product status: location, current quantity
+  * Product transactions: users, dates, job numbs
+  * Transactional history (important)
+  * Historical transaction data
+  * Application interface:
+    * User adminL create users / manage perms
+  * Product admin:
+    * For users with write privs, add new products
+    * For users with read only, view only
+    * Batch creation: add x of y batches with z unique ids for batch
+    * Transactions: basic add, subtract from inventory
+* Optional: mobility
+  * Mobile app for tracking stuff (add/subtract on smartphone)
+* Scanning system
+* Discuss scope
