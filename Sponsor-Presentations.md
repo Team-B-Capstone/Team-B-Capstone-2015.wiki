@@ -7,6 +7,13 @@
 * [Simultaneous MediaWiki by Brandon Sanders](#wiki)
 * [Facebook Reputation by Brandon Sanders](#reputation)
 * [Inventory System by Nick O'Connor](#inventory)
+* [Log Analysis by Conway](#log)
+* [System Health Dashboard by Conway](#health)
+* [Time Card App by Conway](#timecard)
+* [Gerrit Frontend Rewrite by Clark and Greg](#gerrit)
+* [Android Time Management App by Wayne Haythorne](#time)
+* [Real Estate Design App by Ursina Teuscher + Dan](#decision)
+* [ViceKeeper Retirement Savings app by Dan](#vice)
 
 <a name="MIMIC"/>
 #### S-Store MIMIC by Professor Kristin Tufte
@@ -243,6 +250,8 @@
   * Weekly meetings
 
 <a name="inventory"/>
+#### Inventory System by Nick O'Connor
+
 * Basic concept
 * Open source! Doesn’t necessarily have to be internal
 * Multi-platform
@@ -294,3 +303,67 @@
   * Mobile app for tracking stuff (add/subtract on smartphone)
 * Scanning system
 * Discuss scope
+
+
+
+<a name="log"/>
+
+Log analysis
+Many hundreds of Gigabytes of data
+Web based / Mobile UI
+Search
+Consolidation and correlation
+Drill down analysis
+Consolidate logs from apache, tomcat
+Search across them
+correlate a transaction
+Search on some key
+Technologies suggested:
+Apache, Linux, Tomcat, Java, Windows, Hadoop --- flexible tooling
+We’d have access to *some* data
+Maintenance: Conway devs take over
+What do they want out of it?
+Historical research
+We had this transaction the other day that didn’t complete quite right - let’s go back and figure out what happened
+IT focused product / support staff
+How much development?
+However much we want to do, build our own thing on top of open source
+
+
+<a name="health"/>
+Avoid not knowing we’re on fire
+Overview of application health
+Simple, intuitive interface
+Mobile accessible / app
+Capability to determine app status
+Conway has lots of monitoring tools currently
+But not easy view into overall health
+Nicer, cleaner than existing open source tools
+Responsive design, very aesthetically pleasing
+Possibly iOS
+Issue with New Relic: it doesn’t understand how to monitor some legacy apps
+Tech: Android, iOS 8, Razorflow, Java, HTML5
+
+
+<a name="timecard"/>
+Workers clocking in and clocking out
+Web based interface
+Allow a user to login and see their time
+Mobile app
+Display employee timecard view
+Utilize Krono’s API
+Same tech stack + Bootstrap
+
+
+<a name="gerrit"/>
+
+
+<a name="time"/>
+
+
+<a name="decision"/>
+
+
+<a name="vice"/>
+
+
