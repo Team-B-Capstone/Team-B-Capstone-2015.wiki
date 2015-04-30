@@ -12,7 +12,7 @@
 * [Time Card App by Conway](#timecard)
 * [Gerrit Frontend Rewrite by Clark and Greg](#gerrit)
 * [Android Time Management App by Wayne Haythorne](#time)
-* [Real Estate Design App by Ursina Teuscher + Dan](#decision)
+* [Real Estate Decision App by Ursina Teuscher + Dan](#decision)
 * [ViceKeeper Retirement Savings app by Dan](#vice)
 
 <a name="MIMIC"/>
