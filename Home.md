@@ -12,6 +12,7 @@ The purpose of this Wiki is to house all documentation relating to our project a
 
 #### Progress Documentation
 * [Sprint Reports](http://willhopper.com/capstone/reports/)
+* [Midterm Presentation](https://github.com/Team-B-Capstone/Team-B-Capstone-2015/wiki/midterm-presentation)
 
 #### Project Requirements
 `coming soon`
