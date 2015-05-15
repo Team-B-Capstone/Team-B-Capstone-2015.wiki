@@ -1,6 +1,6 @@
 # Project Requirements and Planning
 
-## The following documentation is the result of the S-Store team meeting which occurred on May 15th.
+The following documentation is the result of the S-Store team meeting which occurred on May 15th.
 
 ## Architecture Pertinent to the S-Store Capstone Team
 
@@ -12,6 +12,8 @@ Our API will poll the S-Store client at an interval that we determine for whatev
 * The overview dashboard will ask for a subset of data about all patients
 
 Alerts are calculated in the backend, and so the S-Store client will keep a table of patient alerts which our API will also ask the client for while polling for data. This is how we will know if an alert has been triggered.
+
+We will drop the user management component.
 
 ## Priorities
 
@@ -32,6 +34,15 @@ Alerts are calculated in the backend, and so the S-Store client will keep a tabl
 ** Get specific waveform data about a specific patient
 ** Get data from all patients
 
+Available waveforms, all processed by the client:
+* PAP
+* ECG
+* ABP
+* Heart rate derived from ECG
+* AVF
+* MCL
+* V
+
 This data is returned in JSON format. The backend team is working on setting up some stored procedures now.
 
 ## Setting up S-Store
@@ -39,3 +50,8 @@ This data is returned in JSON format. The backend team is working on setting up 
 * We will need to setup S-Store on our own machine.
 * We can use H-Store's documentation, but clone the S-Store repo instead of H-Store.
 * Once it is installed, it is populated with data by running 'benchmarks'
+** The backend team is working on a simple-mimic benchmark to fill S-Store with MIMIC data
+* Once the data is populated, we turn on the S-Store client and can poll it via our REST API for data.
+** We can also run our own client. It is just a single Java file.
+
+* We may need to work with Cliffy to create a patient ID -> name mapping table. He said it should be easy.
