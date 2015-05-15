@@ -15,7 +15,7 @@ The purpose of this Wiki is to house all documentation relating to our project a
 * [Midterm Presentation](https://github.com/Team-B-Capstone/Team-B-Capstone-2015/wiki/midterm-presentation)
 
 #### Project Requirements
-`coming soon`
+* [Planning](https://github.com/Team-B-Capstone/Team-B-Capstone-2015/wiki/project-requirements)
 
 #### Feature Documentation
 `coming soon`
