@@ -30,9 +30,9 @@ We will drop the user management component.
 
 * Data is retrieved from the S-Store client through stored procedures, which we can write both ourselves and with the help of the backend team.
 * Procedures are flexible, and we should be able to do things like:
-** Get all data about a specific patient
-** Get specific waveform data about a specific patient
-** Get data from all patients
+  * Get all data about a specific patient
+  * Get specific waveform data about a specific patient
+  * Get data from all patients
 
 Available waveforms, all processed by the client:
 * PAP
